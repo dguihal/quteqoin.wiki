@@ -8,6 +8,6 @@ où lat et lon sont respectivement la latitude et la longitudes en décimales si
 
 Il est important de noter deux choses:
 
-    Le cps se doit d'être à la fin du User-Agent,
-    si l'User-Agent est trop long, il sera tronqué.
+* Le cps se doit d'être à la fin du User-Agent
+* Si l'User-Agent est trop long, il sera tronqué.
 
