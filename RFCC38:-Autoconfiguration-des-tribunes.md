@@ -46,4 +46,4 @@ content-type: application/sdp
   * Base est une url absolue: base_url_absolue+/+link_url_relative
 
   
-## Les <services />
+## Les `<services />`
